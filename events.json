@@ -2,14 +2,21 @@
  "source": "easyVerein",
  "events": [
   {
+   "title": "Steffen Sitzung LRVN",
+   "begin": "2026-12-08 00:00:00",
+   "end": "2026-12-09 23:59:59",
+   "allDay": true,
+   "cat": "Bus (ganzjährig)",
+   "res": [],
+   "color": ""
+  },
+  {
    "title": "Trainingswochenende Hameln",
    "begin": "2026-12-11 00:00:00",
    "end": "2026-12-13 23:59:59",
    "allDay": true,
-   "cat": "",
-   "res": [
-    "Bus"
-   ],
+   "cat": "Bus (ganzjährig)",
+   "res": [],
    "color": ""
   },
   {
@@ -22,24 +29,12 @@
    "color": "#2f66f5"
   },
   {
-   "title": "Jahresabschluss Donnerstagsturner",
-   "begin": "2026-12-17 20:00:00",
-   "end": "2026-12-17 22:00:00",
-   "allDay": false,
-   "cat": "",
-   "res": [
-    "Clubraum"
-   ],
-   "color": ""
-  },
-  {
    "title": "Midwinter",
    "begin": "2026-12-18 00:00:00",
    "end": "2026-12-19 23:59:59",
    "allDay": false,
-   "cat": "",
+   "cat": "Bus (ganzjährig)",
    "res": [
-    "Bus",
     "Hänger mittel",
     "Hänger klein"
    ],
@@ -61,25 +56,14 @@
    "begin": "2027-01-04 00:00:00",
    "end": "2027-01-10 23:59:59",
    "allDay": true,
-   "cat": "",
-   "res": [
-    "Bus"
-   ],
+   "cat": "Bus (ganzjährig)",
+   "res": [],
    "color": ""
   },
   {
    "title": "LRVN - Ausbildung Trainer C Leistungssport",
    "begin": "2027-01-23 08:00:00",
    "end": "2027-01-23 18:00:00",
-   "allDay": false,
-   "cat": "",
-   "res": [],
-   "color": ""
-  },
-  {
-   "title": "Ausschusssitzung",
-   "begin": "2027-02-15 19:00:00",
-   "end": "2027-02-15 21:00:00",
    "allDay": false,
    "cat": "",
    "res": [],
@@ -110,10 +94,8 @@
    "begin": "2027-04-09 00:00:00",
    "end": "2027-04-11 23:59:59",
    "allDay": true,
-   "cat": "",
-   "res": [
-    "Bus"
-   ],
+   "cat": "Bus (ganzjährig)",
+   "res": [],
    "color": ""
   },
   {
@@ -121,10 +103,8 @@
    "begin": "2027-04-24 00:00:00",
    "end": "2027-04-25 23:59:59",
    "allDay": true,
-   "cat": "",
-   "res": [
-    "Bus"
-   ],
+   "cat": "Bus (ganzjährig)",
+   "res": [],
    "color": ""
   },
   {
@@ -152,10 +132,9 @@
    "begin": "2027-04-29 00:00:00",
    "end": "2027-05-02 23:59:59",
    "allDay": true,
-   "cat": "",
+   "cat": "Bus (ganzjährig)",
    "res": [
-    "Hänger mittel",
-    "Bus"
+    "Hänger mittel"
    ],
    "color": ""
   },
@@ -165,9 +144,7 @@
    "end": "2027-05-05 23:59:59",
    "allDay": true,
    "cat": "Wanderfahrten",
-   "res": [
-    "Bus"
-   ],
+   "res": [],
    "color": "#2f66f5"
   },
   {
@@ -186,10 +163,8 @@
    "begin": "2027-05-06 08:30:00",
    "end": "2027-05-09 10:30:00",
    "allDay": false,
-   "cat": "",
-   "res": [
-    "Bus"
-   ],
+   "cat": "Bus (ganzjährig)",
+   "res": [],
    "color": ""
   },
   {
