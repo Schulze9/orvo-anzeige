@@ -11,15 +11,6 @@
    "color": ""
   },
   {
-   "title": "Weihnachtsmarkt mit den Groningern",
-   "begin": "2026-12-12 00:00:00",
-   "end": "2026-12-12 23:59:00",
-   "allDay": true,
-   "cat": "Wanderfahrten",
-   "res": [],
-   "color": "#2f66f5"
-  },
-  {
    "title": "Midwinter",
    "begin": "2026-12-18 00:00:00",
    "end": "2026-12-19 23:59:59",
@@ -202,6 +193,17 @@
    "cat": "Bus (ganzjährig)",
    "res": [
     "Hänger mittel"
+   ],
+   "color": ""
+  },
+  {
+   "title": "Elbinselmarathon",
+   "begin": "2027-06-11 15:00:00",
+   "end": "2027-06-12 22:00:00",
+   "allDay": false,
+   "cat": "",
+   "res": [
+    "Hänger klein"
    ],
    "color": ""
   }
